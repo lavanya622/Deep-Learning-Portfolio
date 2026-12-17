@@ -1,0 +1,12 @@
+numpy
+pandas
+nltk
+scikit-learn
+gensim
+transformers
+sentencepiece
+torch
+emoji
+staticvectors
+jupyter
+notebook

@@ -1,0 +1,6 @@
+
+Hello everyone. My name is lavanya.
+I am learning Natural Language Processing.
+SentencePiece is a text tokenization tool.
+It divides text into smaller subword units.
+Machine learning and deep learning are interesting.
